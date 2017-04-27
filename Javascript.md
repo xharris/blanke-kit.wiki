@@ -1,7 +1,11 @@
 # Functions
 ```javascript
     string guid() - returns a randomly generated Globally Unique Identifier
-    String str.hashCode() - returns a hashed version of 'str'
+    string.hashCode() - returns a hashed version of 'str'
+   
+    string htmlEncode(string input)
+    string.replaceAll(string find, string replace)
+    string.addSlashes() // don't remember what this is for
 ```
 
 # UI things
