@@ -1,5 +1,5 @@
 # What is it?
-BlankE Kit is a javascript/css framework that aids in my development of this IDE. It includes the following:
+BlankE Kit is a javascript/css framework that aids in my development of the 'electron' version of the IDE. It includes the following:
 * GUID Generator
 * string hasher
 * UI things
