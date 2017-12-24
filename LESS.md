@@ -1,9 +1,9 @@
 # LESS
 BlankE uses [LESS](http://lesscss.org/) for styling. 
 
-To use these classes in a less file add the following to the top of the file:
+To use these classes in a less file add the following to the top of the file (with the correct relative path):
 ```less
-@import "imports";
+@import "blanke-ui.less";
 ```
 
 Here are some UI classes I made:
