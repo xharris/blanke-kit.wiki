@@ -7,6 +7,10 @@ To use these classes in a less file add the following to the top of the file (wi
 ```
 
 Here are some UI classes I made:
+### Handy stuff
+```less
+.centered // horizontally centers something. parent div must have position:relative
+```
 
 ### Window, Selection
 ```less
